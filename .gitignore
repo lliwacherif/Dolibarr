@@ -1,0 +1,6 @@
+dolibarr/htdocs/conf/conf.php
+dolibarr/htdocs/conf/conf.php.bak
+dolibarr/documents/
+*.log
+.DS_Store
+Thumbs.db
